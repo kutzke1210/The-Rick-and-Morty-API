@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/06/16 14:29:11.576,=C:\Users\dev1\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/06/16 16:51:46.809,C:\Users\dev1\Documents\The Rick and Morty\Unit1.dfm=C:\Users\dev1\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/06/16 16:51:46.809,C:\Users\dev1\Documents\The Rick and Morty\Unit1.pas=C:\Users\dev1\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/06/16 16:51:48.949,C:\Users\dev1\Documents\The Rick and Morty\Project1.dproj=C:\Users\dev1\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
